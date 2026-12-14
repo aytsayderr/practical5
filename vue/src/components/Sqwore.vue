@@ -18,7 +18,10 @@ function sqwore() {
     } else if (Number(a.value) == 0) {
         rac.value = 'Напомню вид уравнения: ' + b.value + 'x + ' + c.value + ' = 0'
         if (Number(b.value) == 0) {
-            damn.value = 'Это вообще не уравнение, введи нормальные коэффициенты'
+            if (Number(c.value) == 0) {
+                damn.value = 'Бесконечное множество решений'
+            }
+            damn.value = 'a и b не могут быть равны 0'
         } else {
             const x = Number((-c.value / b.value).toFixed(2))
             damn.value = 'При a = 0 это линейное уравнение, корень: ' + x

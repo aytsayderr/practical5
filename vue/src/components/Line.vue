@@ -10,6 +10,9 @@ function line() {
     if (lox.value == '' || degenerat.value == '') {
         damn.value = 'Введи число пж' 
     } else if (Number(lox.value) == 0) {
+        if (Number(degenerat.value == 0)){
+            damn.value = 'Бесконечное множество решений'
+        }
         damn.value = 'a не может быть равен 0'
     } else if (isNaN(Number(lox.value)) || isNaN(Number(degenerat.value))) {
         damn.value = 'Введи корректные числа'
