@@ -20,8 +20,9 @@ function sqwore() {
         if (Number(b.value) == 0) {
             if (Number(c.value) == 0) {
                 damn.value = 'Бесконечное множество решений'
+            } else {
+                damn.value = 'a и b не могут быть равны 0'
             }
-            damn.value = 'a и b не могут быть равны 0'
         } else {
             const x = Number((-c.value / b.value).toFixed(2))
             damn.value = 'При a = 0 это линейное уравнение, корень: ' + x
