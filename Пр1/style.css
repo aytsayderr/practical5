@@ -1,0 +1,59 @@
+body{
+    background-image: url("images/bg.png");
+    background-size: cover;
+    background-position: center;
+    repeat-image: no-repeat;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+
+.container{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    color: #ccc;
+    padding: 20px;
+}
+
+.meow{
+    color: hsl(218, 27%, 24%);
+    border-radius: 15px;
+    border: 1px solid hsl(234, 22%, 59%);
+    max-width: 250px;
+    width: 50%;
+    padding: 10px 20px;
+    margin: 3px 0;
+    text-align: center;
+    background-color: oklab(80.613% -0.00553 -0.05463);;
+    backdrop-filter: blur(10px);
+}
+
+.nya {
+    color: hwb(234 24% 60%);
+    border-radius: 15px;
+    border: 1px solid hsl(234, 22%, 59%);
+    max-width: 250px;
+    width: 50%;
+    margin-top: 20px;
+    backdrop-filter: blur(10px);
+}
+
+.button{
+    background-color: hwb(230 38% 45%);
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 10px 2px;
+    cursor: pointer;
+    border-radius: 15px;
+    max-width: 250px;
+    width: 50%;
+    margin-bottom: 20px;
+}

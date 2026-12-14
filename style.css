@@ -1,0 +1,63 @@
+.root {
+    --positX: 0px;
+}
+
+.slider {
+    display: flex;
+    flex-direction: row;
+    transform: translateX(var(--positX));
+    transition: 1s;
+}
+
+.window {
+    width: 100px;
+    height: 100px;
+    overflow: hidden;
+}
+
+.btn{
+    margin-top: 20px;
+    border: 1px solid black;
+    border-radius: 6px;
+    min-width: 70px;
+}
+
+
+.yam {
+    min-width: 100px;
+    min-height: 100px;
+}
+
+.card_panel{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 6px;
+}
+
+.card_top{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.color1 {
+    background-color: lch(55.51% 98.21 43.6);
+}
+.color2 {
+    background-color: hwb(55 15% 0%);
+}
+.color3 {
+    background-color: hsl(119, 59%, 47%);
+}
+.color4 {
+    background-color: hsl(214, 100%, 65%);
+}
+.color5 {
+    background-color: hsl(273, 100%, 50%);
+}

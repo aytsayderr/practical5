@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>practica3</title>
+    <link rel="stylesheet" href="style3.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Форма чтобы узнать кто мой настоящий друг, а кто чмо тупое (сбор на др)</h1>
+    </header>
+
+    <main class="main-container">
+        <form name="BolshayaForma" novalidate class="form">
+            <label for="username">Имя на русском от 2 до 10 символов (чтоб я знала кто чмо):</label>
+            <input type="text" name="username" id="username" pattern="[а-яёА-ЯЁ]+$" maxlength="10" minlength="2" required>
+            <br>
+            <label id="username-error" class="error"></label>
+            <br>
+
+            <label for="usersum">Сумма перевода(ставь сразу лям):</label>
+            <input type="number" name="usersum" id="usersum" min="1" required>
+            <br>
+            <label id="usersum-error" class="error"></label>
+            <br>
+
+            <label for="useremail">Email (чтоб в случае чего тебе прилетела спам атака):</label>
+            <input type="email" name="useremail" id="useremail">
+            <label id="useremail-error" class="error"></label>
+            <br>
+
+            <label for="userdate">Дата перевода (хоть дарить подарки заранее нельзя при ляме можно все):</label>
+            <input type="date" name="userdate" id="userdate" min="2026-11-01" max="2026-11-22" required>
+            <br>
+            <label id="userdate-error" class="error"></label>
+            <br>
+
+            <label for="pincode">Пин-код, если есть (желательно от собственной карты):</label>
+            <input type="number" name="pincode" id="pincode" min="1000" max="9999">
+            <label id="pincode-error" class="error"></label>
+            <br>
+
+            <label for="userrange">Уровень приоритета от 1 до 10 (чтоб знать насколько ты важен, я если чо сама перебираю):</label>
+            <input type="range" name="userrange" id="userrange" min="1" max="10" step="1" value="1">
+            <br>
+
+            <div class="row">
+                <input type="checkbox" name="usercheckbox" id="usercheckbox">
+                <label for="usercheckbox">Регулярный платеж (если хочешь, чтобы я тебе писала раз в месяц):</label>
+            </div>
+            <br>
+
+            <div class="row">
+                <label>Тип подарка:</label>
+                <input type="radio" name="userradio" id="userradio-income" value="Деньга" checked>
+                <label for="userradio-income">Денюжка</label>
+                <input type="radio" name="userradio" id="userradio-outcome" value="Подарок">
+                <label for="userradio-outcome">Подарок от себя</label>
+            </div>
+            <br>
+
+            <label for="userselect">Выберите валюту (в евро приорететнее):</label>
+            <select name="userselect" id="userselect">
+                <option value="₽" selected>Рубль</option>
+                <option value="$">Доллар</option>
+                <option value="€">Евро</option>
+            </select>
+            <br>
+
+            <input type="submit" id="btn" name="usersubmit" value="Отправить деньги">
+            <br>
+            <div id="card">
+                Комментарии по вводу
+            </div>
+        </form>
+
+        <div class="actions">
+            <button id="clear" class="btn">Очистить список</button>
+            <button id="show" class="btn">Показать список в консоли</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Мне на подарок</p>
+        <p>Телефон: +7(999)543-39-50 (он все равно не мой, это для формальности)</p>
+    </footer>
+
+    <script src="script3.js"></script>
+</body>
+</html>

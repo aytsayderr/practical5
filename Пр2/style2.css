@@ -1,0 +1,99 @@
+
+body {
+  margin: 0;
+  min-height: 100vh;               
+  background-image: var(--image);
+  background-size: cover;          
+  background-position: center;     
+  background-repeat: no-repeat;    
+  background-attachment: fixed;
+}
+
+:root {
+    --positY1: 0px;
+    --positY2: 0px;
+    --positY3: 0px;
+    --displye: hidden;
+    --image: url('assets/233.jpg');
+}
+
+.slidir {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: hwb(0 0% 100% / 0.579);
+    color: orangered;
+    font-size: 30pt;
+    box-sizing: border-box;
+    border-radius: 15px;
+    backdrop-filter: blur(15px);
+    font-family: "Rampart One", sans-serif;
+    font-weight: 400;
+}
+
+.sliders1 {
+    display: flex;
+    flex-direction: column;
+    transform: translateY(var(--positY1));
+    transition: 1s;
+}
+
+.sliders2 {
+    display: flex;
+    flex-direction: column;
+    transform: translateY(var(--positY2));
+    transition: 1s;
+}
+
+.sliders3 {
+    display: flex;
+    flex-direction: column;
+    transform: translateY(var(--positY3));
+    transition: 1s;
+}
+
+.winda {
+    width: 100px;
+    height: 100px;
+    overflow: hidden;
+}
+
+.container{
+    display: flex;
+    visibility: var(--displye);
+    flex-direction: row;
+}
+
+.choice{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.btn{
+    margin: 5px;
+    border: none;
+    background-color: #0000007e;
+    color: orangered;
+    border-radius: 6px;
+    backdrop-filter: blur(15px);
+}
+
+.time_btn{
+    border: none;
+    color: orangered;
+    background-color: #000000a0;
+    border-radius: 25px;
+    min-width: 300px;
+    font-size: 30pt;
+    backdrop-filter: blur(15px);
+    max-width: 600px;
+}

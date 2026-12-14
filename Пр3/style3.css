@@ -1,0 +1,212 @@
+:root {
+    --bg-overlay: rgba(0, 40, 50, 0.45);
+    --card-bg: rgba(255, 255, 255, 0.15);
+    --accent: #00b4cc;
+    --text: #ffffff;
+    --text-muted: #e0f7fa;
+    --bar-bg: rgba(0, 0, 0, 0.25);
+    --btn-display: none;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background: url('assets/images.jpg') no-repeat center / cover fixed;
+    font-family: Arial, sans-serif;
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+}
+
+header,
+footer {
+    text-align: center;
+    background-color: var(--bar-bg);
+    backdrop-filter: blur(2px);
+}
+
+header {
+    padding: 18px 20px;
+    font-family: 'Rubik Mono One', sans-serif;
+}
+
+header h1 {
+    font-size: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+footer {
+    padding: 16px 20px;
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.main-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 15px;
+}
+
+.form {
+    background-color: var(--bg-overlay);
+    backdrop-filter: blur(12px);
+    border-radius: 15px;
+    padding: 25px;
+    width: 100%;
+    max-width: 440px;
+    text-align: center;
+}
+
+.form label {
+    font-size: 13px;
+    color: var(--text-muted);
+    display: block;
+    margin: 10px 0 4px;
+}
+
+.form input[type="text"],
+.form input[type="number"],
+.form input[type="email"],
+.form input[type="date"],
+.form select {
+    width: 100%;
+    padding: 10px 12px;
+    background-color: var(--card-bg);
+    border: none;
+    border-radius: 8px;
+    color: var(--text);
+    font-size: 14px;
+    outline: none;
+    text-align: center;
+    text-align-last: center;
+}
+
+.form select option {
+    background-color: #0d1f23;
+    color: var(--text);
+}
+
+.form input[type="range"] {
+    width: 100%;
+    accent-color: var(--accent);
+    margin-top: 4px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: var(--bar-bg);
+    padding: 8px 12px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.row label {
+    margin: 0;
+    color: var(--text);
+    cursor: pointer;
+}
+
+.row input {
+    accent-color: var(--accent);
+}
+
+input[type="submit"] {
+    width: 100%;
+    background-color: var(--accent);
+    color: var(--text);
+    border: none;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 18px;
+}
+
+input[type="submit"]:hover {
+    background-color: hwb(186 17% 39%);
+}
+
+.form .error {
+    color: #ff5252;
+    font-size: 12px;
+    font-style: italic;
+    margin-top: 3px;
+}
+
+.actions {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn {
+    display: var(--btn-display);
+    background-color: var(--bg-overlay);
+    backdrop-filter: blur(10px);
+    color: var(--accent);
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.btn:hover {
+    background-color: var(--accent);
+    color: var(--text);
+}
+
+#card {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+#card > div {
+    background-color: var(--bar-bg);
+    border-radius: 10px;
+    padding: 12px 14px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#card > div > div {
+    white-space: pre-line;
+    line-height: 1.5;
+    color: var(--text);
+}
+
+#card button {
+    align-self: flex-end;
+    background-color: rgba(255, 82, 82, 0.2);
+    color: #ff8a80;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+#card button:hover {
+    background-color: #ff5252;
+    color: var(--text);
+}
