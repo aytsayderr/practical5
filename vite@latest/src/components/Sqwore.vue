@@ -16,7 +16,8 @@ function sqwore() {
     } else if (isNaN(Number(a.value)) || isNaN(Number(b.value)) || isNaN(Number(c.value))) {
         damn.value = 'Введи корректные числа'
     } else if (Number(a.value) == 0) {
-        if (numB == 0) {
+        rac.value = 'Напомню вид уравнения: ' + b.value + 'x + ' + c.value + ' = 0'
+        if (Number(b.value) == 0) {
             damn.value = 'Это вообще не уравнение, введи нормальные коэффициенты'
     } else {
         D.value = b.value**2 - 4 * a.value * c.value
